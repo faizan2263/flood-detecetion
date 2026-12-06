@@ -1,0 +1,141 @@
+{
+  "run": "efficientnet_b0",
+  "calibration_images": 600,
+  "method": "percentile",
+  "depthwise_kept_float": 16,
+  "fp32": {
+    "size_mb": 15.29,
+    "latency_ms_this_pc_4_threads": 4.1,
+    "latency_ms_this_pc_1_thread": 8.1,
+    "thresholds_from_val": {
+      "default_0.5": 0.5,
+      "max_f1": 0.6946702003479004,
+      "recall_95": 0.24920609593391418
+    },
+    "test_auc": 0.9813764215195783,
+    "test_ap": 0.9547294837636672,
+    "test": {
+      "default_0.5": {
+        "threshold": 0.5,
+        "accuracy": 0.9606941730835536,
+        "precision": 0.8925233644859814,
+        "recall": 0.9271844660194175,
+        "f1": 0.9095238095238096,
+        "false_positive_rate": 0.03023221848984957,
+        "false_negative_rate": 0.07281553398058252,
+        "specificity": 0.9697677815101504,
+        "balanced_accuracy": 0.948476123764784,
+        "confusion_matrix": {
+          "tn": 6640,
+          "fp": 207,
+          "fn": 135,
+          "tp": 1719
+        }
+      },
+      "max_f1": {
+        "threshold": 0.6947,
+        "accuracy": 0.9639121940006896,
+        "precision": 0.9203056768558951,
+        "recall": 0.9093851132686084,
+        "f1": 0.9148128052088986,
+        "false_positive_rate": 0.02132320724404849,
+        "false_negative_rate": 0.09061488673139159,
+        "specificity": 0.9786767927559515,
+        "balanced_accuracy": 0.9440309530122799,
+        "confusion_matrix": {
+          "tn": 6701,
+          "fp": 146,
+          "fn": 168,
+          "tp": 1686
+        }
+      },
+      "recall_95": {
+        "threshold": 0.2492,
+        "accuracy": 0.9559820710263188,
+        "precision": 0.8607160372731731,
+        "recall": 0.9466019417475728,
+        "f1": 0.9016182892370921,
+        "false_positive_rate": 0.041478019570614866,
+        "false_negative_rate": 0.05339805825242718,
+        "specificity": 0.9585219804293851,
+        "balanced_accuracy": 0.952561961088479,
+        "confusion_matrix": {
+          "tn": 6563,
+          "fp": 284,
+          "fn": 99,
+          "tp": 1755
+        }
+      }
+    }
+  },
+  "int8": {
+    "size_mb": 4.95,
+    "latency_ms_this_pc_4_threads": 4.38,
+    "latency_ms_this_pc_1_thread": 7.33,
+    "thresholds_from_val": {
+      "default_0.5": 0.5,
+      "max_f1": 0.8766005635261536,
+      "recall_95": 0.39390987157821655
+    },
+    "test_auc": 0.9709428723262291,
+    "test_ap": 0.8945702920940792,
+    "test": {
+      "default_0.5": {
+        "threshold": 0.5,
+        "accuracy": 0.9129985059188599,
+        "precision": 0.7274989630858565,
+        "recall": 0.9460625674217907,
+        "f1": 0.8225087924970692,
+        "false_positive_rate": 0.0959544325982182,
+        "false_negative_rate": 0.05393743257820928,
+        "specificity": 0.9040455674017818,
+        "balanced_accuracy": 0.9250540674117862,
+        "confusion_matrix": {
+          "tn": 6190,
+          "fp": 657,
+          "fn": 100,
+          "tp": 1754
+        }
+      },
+      "max_f1": {
+        "threshold": 0.8766,
+        "accuracy": 0.9378232387081945,
+        "precision": 0.8378795676788472,
+        "recall": 0.8781014023732471,
+        "f1": 0.857519094021596,
+        "false_positive_rate": 0.04600554987585804,
+        "false_negative_rate": 0.12189859762675297,
+        "specificity": 0.953994450124142,
+        "balanced_accuracy": 0.9160479262486945,
+        "confusion_matrix": {
+          "tn": 6532,
+          "fp": 315,
+          "fn": 226,
+          "tp": 1628
+        }
+      },
+      "recall_95": {
+        "threshold": 0.3939,
+        "accuracy": 0.9028847258935755,
+        "precision": 0.7002778880508138,
+        "recall": 0.9514563106796117,
+        "f1": 0.8067688085982164,
+        "false_positive_rate": 0.11026727033737403,
+        "false_negative_rate": 0.04854368932038835,
+        "specificity": 0.889732729662626,
+        "balanced_accuracy": 0.9205945201711188,
+        "confusion_matrix": {
+          "tn": 6092,
+          "fp": 755,
+          "fn": 90,
+          "tp": 1764
+        }
+      }
+    }
+  },
+  "test_agreement": {
+    "max_abs_prob_diff": 0.9616165161132812,
+    "mean_abs_prob_diff": 0.06926896423101425,
+    "same_decision_at_0.5": 0.9357545109757499
+  }
+}

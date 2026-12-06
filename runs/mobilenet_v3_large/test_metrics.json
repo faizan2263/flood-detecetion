@@ -1,0 +1,152 @@
+{
+  "arch": "mobilenet_v3_large",
+  "best_epoch": 9,
+  "n_test": 8701,
+  "test_auc": 0.9813013880676565,
+  "test_ap": 0.953124743660523,
+  "at_threshold": {
+    "default_0.5": {
+      "threshold": 0.5,
+      "accuracy": 0.9564417883001953,
+      "precision": 0.8992961559285327,
+      "recall": 0.8959007551240561,
+      "f1": 0.8975952445285058,
+      "false_positive_rate": 0.027165181831459034,
+      "false_negative_rate": 0.10409924487594391,
+      "specificity": 0.972834818168541,
+      "balanced_accuracy": 0.9343677866462985,
+      "confusion_matrix": {
+        "tn": 6661,
+        "fp": 186,
+        "fn": 193,
+        "tp": 1661
+      }
+    },
+    "max_f1": {
+      "threshold": 0.3641,
+      "accuracy": 0.9546029192046891,
+      "precision": 0.8797501301405518,
+      "recall": 0.9115426105717368,
+      "f1": 0.895364238410596,
+      "false_positive_rate": 0.0337374032422959,
+      "false_negative_rate": 0.08845738942826321,
+      "specificity": 0.9662625967577041,
+      "balanced_accuracy": 0.9389026036647204,
+      "confusion_matrix": {
+        "tn": 6616,
+        "fp": 231,
+        "fn": 164,
+        "tp": 1690
+      }
+    },
+    "recall_95": {
+      "threshold": 0.1325,
+      "accuracy": 0.9440294219055281,
+      "precision": 0.8162887552059231,
+      "recall": 0.9514563106796117,
+      "f1": 0.8787048567870485,
+      "false_positive_rate": 0.05798159778004966,
+      "false_negative_rate": 0.04854368932038835,
+      "specificity": 0.9420184022199504,
+      "balanced_accuracy": 0.946737356449781,
+      "confusion_matrix": {
+        "tn": 6450,
+        "fp": 397,
+        "fn": 90,
+        "tp": 1764
+      }
+    }
+  },
+  "per_source_at_max_f1": {
+    "s0_floodimg": {
+      "n": 714,
+      "accuracy": 0.8977591036414566,
+      "n_flood": 709,
+      "errors": 73
+    },
+    "s10_floodimgds": {
+      "n": 52,
+      "accuracy": 0.9423076923076923,
+      "n_flood": 52,
+      "errors": 3
+    },
+    "s11_fixedcam": {
+      "n": 45,
+      "accuracy": 0.9777777777777777,
+      "n_flood": 0,
+      "errors": 1
+    },
+    "s12_cdd": {
+      "n": 113,
+      "accuracy": 0.9380530973451328,
+      "n_flood": 113,
+      "errors": 7
+    },
+    "s14_medic": {
+      "n": 139,
+      "accuracy": 0.9568345323741008,
+      "n_flood": 139,
+      "errors": 6
+    },
+    "s15_crisismmd": {
+      "n": 120,
+      "accuracy": 0.9416666666666667,
+      "n_flood": 120,
+      "errors": 7
+    },
+    "s1_roadway": {
+      "n": 27,
+      "accuracy": 0.8148148148148148,
+      "n_flood": 27,
+      "errors": 5
+    },
+    "s2_flood10k": {
+      "n": 809,
+      "accuracy": 0.8875154511742892,
+      "n_flood": 592,
+      "errors": 91
+    },
+    "s3_disastercls": {
+      "n": 136,
+      "accuracy": 0.8235294117647058,
+      "n_flood": 78,
+      "errors": 24
+    },
+    "s4_intel": {
+      "n": 2400,
+      "accuracy": 0.99875,
+      "n_flood": 0,
+      "errors": 3
+    },
+    "s5_places": {
+      "n": 2248,
+      "accuracy": 0.9844306049822064,
+      "n_flood": 0,
+      "errors": 35
+    },
+    "s6_atlantis": {
+      "n": 705,
+      "accuracy": 0.9163120567375886,
+      "n_flood": 24,
+      "errors": 59
+    },
+    "s7_euflood": {
+      "n": 46,
+      "accuracy": 0.8043478260869565,
+      "n_flood": 0,
+      "errors": 9
+    },
+    "s8_riwa": {
+      "n": 229,
+      "accuracy": 0.8864628820960698,
+      "n_flood": 0,
+      "errors": 26
+    },
+    "s9_weather": {
+      "n": 918,
+      "accuracy": 0.9498910675381264,
+      "n_flood": 0,
+      "errors": 46
+    }
+  }
+}

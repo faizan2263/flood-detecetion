@@ -1,0 +1,21 @@
+# Whitelist: ignore everything, then allow only what belongs in the repository.
+/*
+!/.gitignore
+!/README.md
+!/CLAUDE.md
+!/download_datasets.py
+!/scripts/
+!/report/
+!/runs/
+!/data/
+
+# never upload: images, raw data, environments, caches
+/data/*
+!/data/splits.csv
+!/data/catalog.csv
+!/data/clip_scores.csv
+!/data/prep_report.json
+__pycache__/
+*.pyc
+/report/build/
+/runs/*/best.pt

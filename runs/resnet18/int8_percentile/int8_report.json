@@ -1,0 +1,141 @@
+{
+  "run": "resnet18",
+  "calibration_images": 600,
+  "method": "percentile",
+  "depthwise_kept_float": 0,
+  "fp32": {
+    "size_mb": 42.63,
+    "latency_ms_this_pc_4_threads": 6.05,
+    "latency_ms_this_pc_1_thread": 21.31,
+    "thresholds_from_val": {
+      "default_0.5": 0.5,
+      "max_f1": 0.6343046426773071,
+      "recall_95": 0.21106091141700745
+    },
+    "test_auc": 0.9804042558186178,
+    "test_ap": 0.9448503868018941,
+    "test": {
+      "default_0.5": {
+        "threshold": 0.5,
+        "accuracy": 0.9541432019308126,
+        "precision": 0.8732683427398666,
+        "recall": 0.918015102481122,
+        "f1": 0.8950828293452538,
+        "false_positive_rate": 0.03607419307726011,
+        "false_negative_rate": 0.08198489751887811,
+        "specificity": 0.9639258069227399,
+        "balanced_accuracy": 0.9409704547019309,
+        "confusion_matrix": {
+          "tn": 6600,
+          "fp": 247,
+          "fn": 152,
+          "tp": 1702
+        }
+      },
+      "max_f1": {
+        "threshold": 0.6343,
+        "accuracy": 0.956097000344788,
+        "precision": 0.896551724137931,
+        "recall": 0.8975188781014024,
+        "f1": 0.8970350404312669,
+        "false_positive_rate": 0.028041478019570614,
+        "false_negative_rate": 0.10248112189859762,
+        "specificity": 0.9719585219804294,
+        "balanced_accuracy": 0.934738700040916,
+        "confusion_matrix": {
+          "tn": 6655,
+          "fp": 192,
+          "fn": 190,
+          "tp": 1664
+        }
+      },
+      "recall_95": {
+        "threshold": 0.2111,
+        "accuracy": 0.9357545109757499,
+        "precision": 0.7897091722595079,
+        "recall": 0.9519956850053938,
+        "f1": 0.863291758376131,
+        "false_positive_rate": 0.0686432014020739,
+        "false_negative_rate": 0.04800431499460626,
+        "specificity": 0.9313567985979261,
+        "balanced_accuracy": 0.94167624180166,
+        "confusion_matrix": {
+          "tn": 6377,
+          "fp": 470,
+          "fn": 89,
+          "tp": 1765
+        }
+      }
+    }
+  },
+  "int8": {
+    "size_mb": 10.78,
+    "latency_ms_this_pc_4_threads": 2.21,
+    "latency_ms_this_pc_1_thread": 6.72,
+    "thresholds_from_val": {
+      "default_0.5": 0.5,
+      "max_f1": 0.615418016910553,
+      "recall_95": 0.2122431844472885
+    },
+    "test_auc": 0.9804104002902713,
+    "test_ap": 0.9433652801982537,
+    "test": {
+      "default_0.5": {
+        "threshold": 0.5,
+        "accuracy": 0.9532237673830595,
+        "precision": 0.8681933842239186,
+        "recall": 0.9201725997842503,
+        "f1": 0.8934275988478659,
+        "false_positive_rate": 0.03782678545348328,
+        "false_negative_rate": 0.07982740021574973,
+        "specificity": 0.9621732145465167,
+        "balanced_accuracy": 0.9411729071653835,
+        "confusion_matrix": {
+          "tn": 6588,
+          "fp": 259,
+          "fn": 148,
+          "tp": 1706
+        }
+      },
+      "max_f1": {
+        "threshold": 0.6154,
+        "accuracy": 0.9559820710263188,
+        "precision": 0.893525949705725,
+        "recall": 0.9007551240560949,
+        "f1": 0.8971259736771421,
+        "false_positive_rate": 0.02906382357236746,
+        "false_negative_rate": 0.09924487594390508,
+        "specificity": 0.9709361764276325,
+        "balanced_accuracy": 0.9358456502418637,
+        "confusion_matrix": {
+          "tn": 6648,
+          "fp": 199,
+          "fn": 184,
+          "tp": 1670
+        }
+      },
+      "recall_95": {
+        "threshold": 0.2122,
+        "accuracy": 0.9335708539248362,
+        "precision": 0.7828014184397163,
+        "recall": 0.9525350593311759,
+        "f1": 0.859367396593674,
+        "false_positive_rate": 0.07156418869577917,
+        "false_negative_rate": 0.04746494066882417,
+        "specificity": 0.9284358113042208,
+        "balanced_accuracy": 0.9404854353176983,
+        "confusion_matrix": {
+          "tn": 6357,
+          "fp": 490,
+          "fn": 88,
+          "tp": 1766
+        }
+      }
+    }
+  },
+  "test_agreement": {
+    "max_abs_prob_diff": 0.3415212035179138,
+    "mean_abs_prob_diff": 0.006308233365416527,
+    "same_decision_at_0.5": 0.9947132513504195
+  }
+}

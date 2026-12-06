@@ -1,0 +1,28 @@
+[14:38:20] args: {'arch': 'efficientnet_b0', 'epochs': 15, 'batch': 128, 'lr': 0.0005, 'wd': 0.05, 'size': 224, 'workers': 16, 'seed': 42, 'out': None}
+[14:38:20] train: 41600 images  flood=8601  non_flood=32999
+[14:38:20] val: 8623 images  flood=1814  non_flood=6809
+[14:38:20] test: 8701 images  flood=1854  non_flood=6847
+[14:38:34] model efficientnet_b0: 4.01 M parameters
+[14:39:48] epoch  1/15  loss 0.3668  train_acc 0.8563 | val AP 0.9437 AUC 0.9830 acc 0.9355 P 0.7880 R 0.9487 F1 0.8609  (74s)  * best
+[14:40:09] epoch  2/15  loss 0.2461  train_acc 0.9365 | val AP 0.9475 AUC 0.9850 acc 0.9337 P 0.7772 R 0.9598 F1 0.8589  (21s)  * best
+[14:40:30] epoch  3/15  loss 0.2208  train_acc 0.9498 | val AP 0.9460 AUC 0.9811 acc 0.9431 P 0.8228 R 0.9294 F1 0.8729  (21s)
+[14:40:51] epoch  4/15  loss 0.2060  train_acc 0.9568 | val AP 0.9530 AUC 0.9826 acc 0.9543 P 0.8671 R 0.9245 F1 0.8949  (21s)  * best
+[14:41:12] epoch  5/15  loss 0.1908  train_acc 0.9648 | val AP 0.9602 AUC 0.9862 acc 0.9516 P 0.8491 R 0.9366 F1 0.8907  (21s)  * best
+[14:41:33] epoch  6/15  loss 0.1793  train_acc 0.9707 | val AP 0.9500 AUC 0.9831 acc 0.9531 P 0.8604 R 0.9278 F1 0.8928  (21s)
+[14:41:54] epoch  7/15  loss 0.1702  train_acc 0.9749 | val AP 0.9507 AUC 0.9858 acc 0.9549 P 0.8561 R 0.9443 F1 0.8980  (21s)
+[14:42:15] epoch  8/15  loss 0.1651  train_acc 0.9771 | val AP 0.9562 AUC 0.9819 acc 0.9592 P 0.8843 R 0.9272 F1 0.9053  (21s)
+[14:42:36] epoch  9/15  loss 0.1583  train_acc 0.9805 | val AP 0.9524 AUC 0.9856 acc 0.9585 P 0.8722 R 0.9405 F1 0.9050  (21s)
+[14:42:57] epoch 10/15  loss 0.1510  train_acc 0.9847 | val AP 0.9563 AUC 0.9864 acc 0.9615 P 0.8820 R 0.9432 F1 0.9116  (21s)
+[14:43:18] epoch 11/15  loss 0.1480  train_acc 0.9860 | val AP 0.9600 AUC 0.9835 acc 0.9642 P 0.8992 R 0.9344 F1 0.9165  (21s)
+[14:43:39] epoch 12/15  loss 0.1438  train_acc 0.9886 | val AP 0.9589 AUC 0.9838 acc 0.9631 P 0.8929 R 0.9372 F1 0.9145  (21s)
+[14:44:00] epoch 13/15  loss 0.1402  train_acc 0.9898 | val AP 0.9603 AUC 0.9839 acc 0.9653 P 0.9031 R 0.9355 F1 0.9190  (21s)  * best
+[14:44:21] epoch 14/15  loss 0.1409  train_acc 0.9893 | val AP 0.9602 AUC 0.9844 acc 0.9650 P 0.8992 R 0.9388 F1 0.9186  (21s)
+[14:44:42] epoch 15/15  loss 0.1385  train_acc 0.9902 | val AP 0.9593 AUC 0.9841 acc 0.9649 P 0.9008 R 0.9361 F1 0.9181  (21s)
+[14:44:42] best epoch: 13 (val AP 0.9603)
+[14:44:44] thresholds chosen on val: {'default_0.5': 0.5, 'max_f1': 0.6959583163261414, 'recall_95': 0.25349125266075134}
+[14:44:58] TEST @ default_0.5 (0.500): acc 0.9614  P 0.8953  R 0.9272  F1 0.9110  FPR 0.0294  FNR 0.0728  {'tn': 6646, 'fp': 201, 'fn': 135, 'tp': 1719}
+[14:44:58] TEST @ max_f1 (0.696): acc 0.9633  P 0.9187  R 0.9083  F1 0.9135  FPR 0.0218  FNR 0.0917  {'tn': 6698, 'fp': 149, 'fn': 170, 'tp': 1684}
+[14:44:58] TEST @ recall_95 (0.254): acc 0.9560  P 0.8607  R 0.9466  F1 0.9016  FPR 0.0415  FNR 0.0534  {'tn': 6563, 'fp': 284, 'fn': 99, 'tp': 1755}
+[14:44:58] TEST AUC 0.9814  AP 0.9546
+[14:45:01] ONNX: {'onnx_file': 'runs/efficientnet_b0/model.onnx', 'size_mb': 15.289689064025879, 'images_compared': 256, 'max_abs_prob_diff': 7.659196853637695e-06, 'argmax_agreement': 1.0, 'passed': True, 'cpu_latency_ms_batch1_this_pc': 2.3193797199928667}
+[14:45:01] done

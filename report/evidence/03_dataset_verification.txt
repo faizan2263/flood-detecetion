@@ -1,0 +1,16 @@
+$ verification of data/splits.csv
+58924 rows; missing files: 0 ; duplicate paths: 0
+label  flood  non_flood    All
+split                         
+test    1854       6847   8701
+train   8601      32999  41600
+val     1814       6809   8623
+All    12269      46655  58924
+groups spanning more than one split: 0
+ref_seen images in test split: 0
+
+$ find data/processed -type f | wc -l
+58924
+$ du -sh data/processed datasets
+1.8G	data/processed
+21G	datasets

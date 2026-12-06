@@ -1,0 +1,23 @@
+$ date
+Sun Dec  6 03:11:44 PM PKT 2026
+
+$ cat /etc/os-release | head -2; uname -r
+NAME="Pop!_OS"
+VERSION="22.04 LTS"
+6.12.10-76061203-generic
+
+$ lscpu | grep 'Model name'; nproc; free -h
+Model name:                           Intel(R) Core(TM) i9-14900KF
+32
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi       7.4Gi        39Gi       1.3Gi        15Gi        49Gi
+
+$ nvidia-smi --query-gpu=name,driver_version,memory.total --format=csv
+name, driver_version, memory.total [MiB]
+NVIDIA GeForce RTX 4090, 570.153.02, 24564 MiB
+
+$ nvidia-smi | head -4
+Sun Dec  6 15:11:44 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.153.02             Driver Version: 570.153.02     CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+

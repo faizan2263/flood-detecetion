@@ -1,0 +1,9 @@
+{
+  "onnx_file": "runs/mobilenet_v3_large/model.onnx",
+  "size_mb": 16.030803680419922,
+  "images_compared": 256,
+  "max_abs_prob_diff": 3.039836883544922e-06,
+  "argmax_agreement": 1.0,
+  "passed": true,
+  "cpu_latency_ms_batch1_this_pc": 1.0755286901257932
+}

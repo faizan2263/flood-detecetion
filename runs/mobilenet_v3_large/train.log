@@ -1,0 +1,28 @@
+[15:28:15] args: {'arch': 'mobilenet_v3_large', 'epochs': 15, 'batch': 128, 'lr': 0.0005, 'wd': 0.05, 'size': 224, 'workers': 16, 'seed': 42, 'out': None}
+[15:28:15] train: 41600 images  flood=8601  non_flood=32999
+[15:28:15] val: 8623 images  flood=1814  non_flood=6809
+[15:28:15] test: 8701 images  flood=1854  non_flood=6847
+[15:28:15] model mobilenet_v3_large: 4.20 M parameters
+[15:29:17] epoch  1/15  loss 0.3599  train_acc 0.8595 | val AP 0.9326 AUC 0.9781 acc 0.9352 P 0.8039 R 0.9151 F1 0.8559  (61s)  * best
+[15:29:33] epoch  2/15  loss 0.2427  train_acc 0.9367 | val AP 0.9253 AUC 0.9771 acc 0.9184 P 0.7426 R 0.9366 F1 0.8284  (16s)
+[15:29:50] epoch  3/15  loss 0.2183  train_acc 0.9499 | val AP 0.9343 AUC 0.9802 acc 0.8985 P 0.6848 R 0.9592 F1 0.7991  (17s)  * best
+[15:30:06] epoch  4/15  loss 0.2026  train_acc 0.9576 | val AP 0.9438 AUC 0.9781 acc 0.9499 P 0.8793 R 0.8831 F1 0.8812  (16s)  * best
+[15:30:22] epoch  5/15  loss 0.1881  train_acc 0.9656 | val AP 0.9384 AUC 0.9716 acc 0.9425 P 0.9290 R 0.7867 F1 0.8519  (16s)
+[15:30:38] epoch  6/15  loss 0.1811  train_acc 0.9689 | val AP 0.9448 AUC 0.9798 acc 0.9502 P 0.8609 R 0.9107 F1 0.8851  (16s)  * best
+[15:30:55] epoch  7/15  loss 0.1705  train_acc 0.9734 | val AP 0.9503 AUC 0.9847 acc 0.9500 P 0.8463 R 0.9316 F1 0.8869  (17s)  * best
+[15:31:12] epoch  8/15  loss 0.1623  train_acc 0.9783 | val AP 0.9535 AUC 0.9808 acc 0.9509 P 0.8587 R 0.9179 F1 0.8873  (17s)  * best
+[15:31:29] epoch  9/15  loss 0.1568  train_acc 0.9813 | val AP 0.9595 AUC 0.9829 acc 0.9598 P 0.9114 R 0.8958 F1 0.9035  (17s)  * best
+[15:31:46] epoch 10/15  loss 0.1489  train_acc 0.9851 | val AP 0.9447 AUC 0.9851 acc 0.9573 P 0.8615 R 0.9498 F1 0.9035  (17s)
+[15:32:02] epoch 11/15  loss 0.1438  train_acc 0.9876 | val AP 0.9491 AUC 0.9832 acc 0.9579 P 0.8730 R 0.9361 F1 0.9034  (17s)
+[15:32:19] epoch 12/15  loss 0.1413  train_acc 0.9884 | val AP 0.9574 AUC 0.9811 acc 0.9605 P 0.8996 R 0.9140 F1 0.9068  (16s)
+[15:32:36] epoch 13/15  loss 0.1373  train_acc 0.9907 | val AP 0.9513 AUC 0.9822 acc 0.9602 P 0.8894 R 0.9261 F1 0.9074  (17s)
+[15:32:52] epoch 14/15  loss 0.1362  train_acc 0.9911 | val AP 0.9544 AUC 0.9827 acc 0.9609 P 0.8943 R 0.9234 F1 0.9086  (16s)
+[15:33:09] epoch 15/15  loss 0.1357  train_acc 0.9913 | val AP 0.9550 AUC 0.9828 acc 0.9605 P 0.8924 R 0.9234 F1 0.9076  (16s)
+[15:33:09] best epoch: 9 (val AP 0.9595)
+[15:33:10] thresholds chosen on val: {'default_0.5': 0.5, 'max_f1': 0.3640989661216736, 'recall_95': 0.1325145661830902}
+[15:33:22] TEST @ default_0.5 (0.500): acc 0.9564  P 0.8993  R 0.8959  F1 0.8976  FPR 0.0272  FNR 0.1041  {'tn': 6661, 'fp': 186, 'fn': 193, 'tp': 1661}
+[15:33:22] TEST @ max_f1 (0.364): acc 0.9546  P 0.8798  R 0.9115  F1 0.8954  FPR 0.0337  FNR 0.0885  {'tn': 6616, 'fp': 231, 'fn': 164, 'tp': 1690}
+[15:33:22] TEST @ recall_95 (0.133): acc 0.9440  P 0.8163  R 0.9515  F1 0.8787  FPR 0.0580  FNR 0.0485  {'tn': 6450, 'fp': 397, 'fn': 90, 'tp': 1764}
+[15:33:22] TEST AUC 0.9813  AP 0.9531
+[15:33:25] ONNX: {'onnx_file': 'runs/mobilenet_v3_large/model.onnx', 'size_mb': 16.030803680419922, 'images_compared': 256, 'max_abs_prob_diff': 3.039836883544922e-06, 'argmax_agreement': 1.0, 'passed': True, 'cpu_latency_ms_batch1_this_pc': 1.0755286901257932}
+[15:33:25] done
